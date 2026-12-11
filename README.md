@@ -1,36 +1,33 @@
 # Oregon Fire Analysis
 
-## Key findings
+This project looks at more than 23,000 wildfires recorded by the Oregon Department of Forestry (ODF) between 2000 and 2022. It asks four questions about how often fires happen, what starts them, where they happen, and how much land they burn. Each question has a graph and a statistical test that checks whether the pattern is real or could just be chance.
 
-| Question |
-|---|---|
-| 1. Are there more fires per year now than in 2000? | **There's 
-| 2. What starts the most fires, and do those causes burn the most land? | 
-| 3. Do fires differ by county? | 
-| 4. Is each fire burning more land than it used to? | 
+## Data and Disclaimers
 
-## Disclaimers
-
-- **With n = 23349, almost every test is significant:** Effect sizes of V, w, η², or any other odds ratios can hoist a large difference.
+- **Source:** ODF fire occurrence records, 2000–2022.
+- **Coverage:** Only fires on **land that ODF protects** (mostly state and private forest land). Fires on federal land, such as national forests, are **not included**. That means these numbers don't cover every wildfire in Oregon.
+- **"Protected acres"** means the acres burned on ODF-protected land.
+- For Questions 2 and 3, fires listed as "Under Investigation" (cause not yet known) were left out because there's no cause to compare.
+- A **"large fire"** here means one that burned **100 acres or more**.- 
 - **MOST IMPORTANTLY:** Based on my discretion, not all categorical/numerical values from the original dataset were taken into account. Also, the statistical results down below are solely based from my altered dataset. 
 
 ## Approach
 
 - **Python (pandas/matplotlib):** cleaned and rearranged the data and a chart for each question (charts can be found on my LinkedIn page)
-- **SQL:** exploring and summarizing the data for each question
-- **R:** running statistical tests for each question
+- **SQL and Excel:** cross-checking and summarizing the data
+- **R:** running a statistical test for each question
 
 ## Q1. Has the number of wildfires per year changed?
 
 ![Number of fires per year](figures/q1_graph.png)
 
-**What the graph shows:** Oregon has had roughly 700 to 1,350 fires a year. There was a low stretch from 2010 to 2012 (about 700 a year) and a peak in 2006 (about 1,350). Overall, the line goes up and down without a steady climb or drop.
+**What the graph shows:** Oregon has had roughly 700 to 1,350 fires a year. Notably, there was a low stretch from 2010 to 2012 (about 700 a year) and a peak in 2006 (about 1,350). Overall, the line goes up and down without a steady climb or drop.
 
 **The test:** A **Mann-Kendall trend test** checks whether later years tend to have higher (or lower) values than earlier years. Its score, **tau**, runs from −1 (always going down) to +1 (always going up). A score near 0 means no trend.
 
 **Result:** tau = −0.16, p = 0.29
 
-**What it means:** Not significant. **The number of fires per year has not clearly gone up or down since 2000.** Some years are busier than others, but there's no long-term trend.
+**What it means:** Not significant. **The number of fires per year has not clearly gone up or down since 2000.** While some years are have more fires than others, there's no long-term trend.
 
 ---
 
@@ -38,11 +35,9 @@
 
 ![Share of fires and acres burned by cause](figures/q2_graph.png)
 
-**What the graph shows:** The blue bars show each cause's share of **fires**. The orange bars show its share of **acres burned**.
+**Explaining what you see in the graph:** The blue bars show each cause's share of **fires**. The orange bars show its share of **acres burned**.
 
-- **Lightning** starts about 27% of fires but burns about **50% of the acres**. It starts more fires than any other cause *and* those fires burn much more than their share of land.
-- **Equipment use** and **debris burning** together start almost 40% of fires but burn less than 10% of the acres. These fires happen often but usually stay small.
-- **"Under Investigation"** is less than 1% of fires but about **37% of acres**. A small number of very large fires don't have a known cause yet, so it's hard to say for sure which cause burns the most land overall.
+**What the graph shows:** **Lightning** starts about 27% of fires but burns about **50% of the acres**. It starts more fires than any other cause *and* those fires burn much more than their share of land. **Equipment use** and **debris burning** together start almost 40% of fires but burn less than 10% of the acres. These fires happen often but usually stay small. **"Under Investigation"** is less than 1% of fires but about **37% of acres**. This information was as of 2022, so a small number of very large fires didn't have a known cause, so it's hard to say for sure which cause burns the most land overall.
 
 **How often each cause produces a large fire (100+ acres):**
 
@@ -62,7 +57,7 @@
 
 **Result:** p < 0.0001 (no simulated table was as extreme as the real one)
 
-**What it means:** Significant. **Some causes are much more likely to produce large fires than others.** A lightning fire is about 15 times more likely than a smoking fire to grow past 100 acres. Railroad fires also grow large fairly often, but there are so few of them (136) that this rate is less reliable.
+**What it means:** Statistically significant. **Some causes are much more likely to produce large fires than others.** A lightning fire is about 15 times more likely than a smoking fire to grow past 100 acres. Railroad fires also grow large fairly often, but there are so few of them (136) that this rate is less reliable.
 
 ---
 
@@ -113,3 +108,7 @@ Fires in rural, high-elevation, and eastern counties are mostly started by light
 **Result:** tau = 0.27, p = 0.068
 
 **What it means:** Not significant at the 0.05 level, but close. **There are signs that fires are getting bigger on average, but the evidence isn't strong enough to be sure.** Because Question 1 found no change in the *number* of fires, any growth in acres burned would come from fires getting larger, not from there being more of them. A few more years of data could settle this.
+
+## Analysis
+
+- 
