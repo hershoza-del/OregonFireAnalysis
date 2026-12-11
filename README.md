@@ -4,7 +4,7 @@ This project looks at more than 23,000 wildfires recorded by the Oregon Departme
 
 ## Data and Disclaimers
 
-- **Source:** ODF fire occurrence records, 2000–2022. Original dataset can be found here: 
+- **Source:** ODF fire occurrence records, 2000–2022. Original dataset can be found from Kaggle: https://www.kaggle.com/datasets/mattop/fire-occurrence-and-cause-data-2000-2022 
 - **Coverage:** Only fires on land that ODF protects (mostly state and private forest land). Fires on federal land, such as national forests, are **not included**. That means these numbers don't cover every wildfire in Oregon.
 - **"Protected acres"** means the acres burned on ODF-protected land.
 - For Questions 2 and 3, fires listed as "Under Investigation" (cause not yet known) were left out because there's no cause to compare.
@@ -13,7 +13,7 @@ This project looks at more than 23,000 wildfires recorded by the Oregon Departme
 
 ## Approach
 
-- **Python (pandas/matplotlib):** cleaned and rearranged the data and a chart for each question (charts can be found on my LinkedIn page)
+- **Python (pandas/matplotlib):** cleaned and rearranged the data and a chart for each question (charts can also be found on my LinkedIn page)
 - **SQL and Excel:** cross-checking and summarizing the data
 - **R:** running a statistical test for each question
 
@@ -29,7 +29,7 @@ This project looks at more than 23,000 wildfires recorded by the Oregon Departme
 
 **Result:** tau = −0.16, p = 0.29
 
-**What it means:** This isn't statistically significant. The number of fires per year has not clearly gone up or down since 2000. While some years are have more fires than others, there's no long-term trend.
+**What it means:** This isn't statistically significant. The number of fires per year has not clearly gone up or down since 2000. While some years have more fires than others, there's no long-term trend.
 
 ---
 
