@@ -19,7 +19,7 @@ This project looks at more than 23,000 wildfires recorded by the Oregon Departme
 
 ## Q1. Has the number of wildfires per year changed?
 
-![Number of fires per year](figures/q1%graph.png)
+![Number of fires per year](figures/q1_graph.png)
 
 **What the graph shows:** Oregon has had roughly 700 to 1,350 fires a year. Notably, there was a low stretch from 2010 to 2012 (about 700 a year) and a peak in 2006 (about 1,350). Overall, the line goes up and down without a steady climb or drop.
 
@@ -35,7 +35,7 @@ This project looks at more than 23,000 wildfires recorded by the Oregon Departme
 
 ## Q2. What causes the most fires, and do those causes burn the most land?
 
-![Share of fires and acres burned by cause](figures/q2%graph.png)
+![Share of fires and acres burned by cause](figures/q2_graph.png)
 
 **TO AVOID CONFUSION:** The blue bars show each cause's share of fires. The orange bars show its share of acres burned.
 
@@ -71,7 +71,7 @@ This project looks at more than 23,000 wildfires recorded by the Oregon Departme
 
 ## Q3. Which counties have the most fires, and do the causes differ by place?
 
-![Fire causes by county](figures/q3%graph.png)
+![Fire causes by county](figures/q3_graph.png)
 
 **Top 10 counties by number of fires (known cause only):**
 
@@ -109,7 +109,7 @@ This test checks whether the mix of causes is the same in every county, or wheth
 
 ## Q4. Are fires burning more land than they used to?
 
-![Protected acres burned by year](figures/q4%graph.png)
+![Protected acres burned by year](figures/q4_graph.png)
 
 **What the graph shows:** The graph shows total acres burned each year, on a log scale, so each step up the axis means 10 times more land (10^4 = 10000). Most years before 2012 burned under 15,000 acres. Since 2012, many years have burned 50,000 to 100,000+ acres, and 2020 was by far the worst year, at more than 500,000 acres.
 
