@@ -1,5 +1,6 @@
 # Oregon Fire Analysis
 
+Oregon is known for its forests, but it's also a state where wildfires can occur.
 This project looks at more than 23,000 wildfires recorded by the Oregon Department of Forestry (ODF) between 2000 and 2022. It asks four questions about how often fires happen, what starts them, where they happen, and how much land they burn. Each question has a graph and a statistical test that checks whether the pattern is real or could just be chance.
 
 ## Data and Disclaimers
@@ -120,7 +121,3 @@ This test checks whether the mix of causes is the same in every county, or wheth
 **Result:** tau = 0.27, p = 0.068
 
 **What it means:** This isn't significant at the 0.05 level, but close. While there are some signs that fires are getting bigger on average, but from the 2022 dataset, the evidence isn't strong enough to be sure. As Question 1 found no change in the *number* of fires, as it fluctuates, any growth in acres burned would come from fires getting larger, not from there being more of them.
-
-## Analysis
-
-- 
