@@ -18,7 +18,7 @@ This project looks at more than 23,000 wildfires recorded by the Oregon Departme
 - **SQL and Excel:** cross-checking and summarizing the data
 - **R:** running a statistical test for each question
 
-## Q1. Has the number of wildfires per year changed?
+## Q1. Has the number of wildfires per year gone up, gone down, or stayed the same since 2000?
 
 ![Number of fires per year](figures/q1_graph.png)
 
